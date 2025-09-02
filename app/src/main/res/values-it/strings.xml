@@ -1,0 +1,474 @@
+<resources>
+    <!-- App Info -->
+    <string name="app_name">TrackThat</string>
+    
+    <!-- Authentication -->
+    <string name="login_title">Accedi</string>
+    <string name="register_title">Registrati</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Conferma password</string>
+    <string name="login_button">Accedi</string>
+    <string name="register_button">Registrati</string>
+    <string name="forgot_password">Password dimenticata?</string>
+    <string name="reset_password_title">Reimposta password</string>
+    <string name="reset_password_description">Inserisci la tua email per ricevere le istruzioni di reset</string>
+    <string name="send_reset_email">Invia email di reset</string>
+    <string name="back_to_login">Torna al login</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Recurring Transactions -->
+    <string name="recurring_transaction">Transazione Ricorrente</string>
+    <string name="recurrence_frequency">Frequenza</string>
+    <string name="select_frequency">Seleziona frequenza</string>
+    <string name="daily">Giornaliera</string>
+    <string name="weekly">Settimanale</string>
+    <string name="monthly">Mensile</string>
+    <string name="yearly">Annuale</string>
+    <string name="end_date_optional">Data fine (opzionale)</string>
+    <string name="no_end_date">Nessuna data fine</string>
+    <string name="set_date">Imposta data</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_accounts">Conti</string>
+    <string name="nav_transactions">Transazioni</string>
+    <string name="nav_investments">Investimenti</string>
+    <string name="nav_settings">Impostazioni</string>
+    
+    <!-- Home -->
+    <string name="add_widget">Aggiungi Widget</string>
+    <string name="widget_total_balance">Saldo totale</string>
+    <string name="widget_recent_transactions">Ultime transazioni</string>
+    <string name="widget_expenses_by_category">Spese per categoria</string>
+    <string name="widget_pie_chart_expenses">Grafico a torta delle spese</string>
+    <string name="widget_savings_goals">Obiettivi di risparmio</string>
+    
+    <!-- Widget Dialog -->
+    <string name="add_widget_title">Aggiungi Widget</string>
+    <string name="select_widget_message">Seleziona un widget da aggiungere alla tua home:</string>
+    <string name="all_widgets_added">Tutti i widget sono già stati aggiunti!</string>
+    <string name="close">Chiudi</string>
+    
+    <!-- Widget Descriptions -->
+    <string name="widget_total_balance_desc">Visualizza il saldo totale di tutti i tuoi conti</string>
+    <string name="widget_recent_transactions_desc">Mostra le ultime transazioni effettuate</string>
+    <string name="widget_expenses_by_category_desc">Analizza le spese divise per categoria</string>
+    <string name="widget_pie_chart_expenses_desc">Visualizza le spese con un grafico a torta</string>
+    <string name="widget_savings_goals_desc">Monitora i tuoi obiettivi di risparmio</string>
+    
+    <!-- Goals -->
+    <string name="new_goal">Nuovo obiettivo</string>
+    <string name="goal_completed">Obiettivo completato!</string>
+    <string name="in_progress">In corso...</string>
+    <string name="allocate">Alloca</string>
+    <string name="progress">Progresso: %d%%</string>
+    <string name="no_goals">Nessun obiettivo</string>
+    <string name="tap_to_add_goal">Tocca qui per aggiungere il tuo primo obiettivo di risparmio</string>
+    <string name="see_all_goals">Vedi tutti gli obiettivi</string>
+    <string name="active_goals">Obiettivi attivi</string>
+    <string name="completed_goals">Obiettivi completati</string>
+    <string name="savings_goals">Obiettivi di risparmio</string>
+    <string name="add_new_goal">Aggiungi nuovo obiettivo</string>
+    <string name="create_first_goal_description">Crea il tuo primo obiettivo di risparmio per iniziare a monitorare i tuoi progressi</string>
+    
+    <!-- Goal Dialog -->
+    <string name="new_goal_title">Nuovo Obiettivo</string>
+    <string name="create_goal_subtitle">Crea un nuovo obiettivo di risparmio</string>
+    <string name="goal_name">Nome obiettivo</string>
+    <string name="goal_target_amount">Importo obiettivo</string>
+    <string name="goal_name_placeholder">Nome obiettivo</string>
+    <string name="icon">Icona</string>
+    <string name="color">Colore</string>
+    <string name="cancel">Annulla</string>
+    <string name="create_goal">Crea Obiettivo</string>
+    
+    <!-- Allocate Funds Dialog -->
+    <string name="allocate_funds">Alloca fondi</string>
+    <string name="allocate_funds_for">per %s</string>
+    <string name="amount_to_allocate">Importo da allocare</string>
+    <string name="account">Conto</string>
+    <string name="select_account">Seleziona conto</string>
+    <string name="allocate_funds_button">Alloca Fondi</string>
+    
+    <!-- Transactions -->
+    <string name="add_transaction">Aggiungi transazione</string>
+    <string name="amount">Importo</string>
+    <string name="description">Descrizione</string>
+    <string name="category">Categoria</string>
+    <string name="date">Data</string>
+    <string name="save">Salva</string>
+    <string name="see_all_transactions">Vedi tutte le transazioni</string>
+    
+    <!-- Accounts -->
+    <string name="add_account">Aggiungi conto</string>
+    <string name="account_name">Nome conto</string>
+    <string name="balance">Saldo</string>
+    <string name="edit">Modifica</string>
+    <string name="delete">Elimina</string>
+    
+    <!-- Settings -->
+    <string name="profile">Profilo</string>
+    <string name="language">Lingua</string>
+    <string name="support">Supporto</string>
+    <string name="app_info">Info App</string>
+    <string name="delete_account">Elimina Account</string>
+    <string name="dark_theme">Tema scuro</string>
+    <string name="category_management">Gestione categorie</string>
+    
+    <!-- Language -->
+    <string name="select_language">Seleziona lingua</string>
+    <string name="italian">Italiano</string>
+    <string name="english">Inglese</string>
+    <string name="language_changed">Lingua cambiata</string>
+    <string name="restart_required">Riavvia l\'app per applicare le modifiche</string>
+    
+    <!-- Common -->
+    <string name="add">Aggiungi</string>
+    <string name="remove">Rimuovi</string>
+    <string name="confirm">Conferma</string>
+    <string name="back">Indietro</string>
+    <string name="next">Avanti</string>
+    <string name="done">Fatto</string>
+    <string name="loading">Caricamento...</string>
+    <string name="error">Errore</string>
+    <string name="success">Successo</string>
+    
+    <!-- Validation Errors -->
+    <string name="error_enter_goal_name">Inserisci un nome per l\'obiettivo</string>
+    <string name="error_enter_goal_amount">Inserisci l\'importo obiettivo</string>
+    <string name="error_invalid_goal_amount">Importo obiettivo non valido</string>
+    <string name="error_enter_amount">Inserisci un importo</string>
+    <string name="error_invalid_amount">Importo non valido</string>
+    <string name="error_select_account">Seleziona un conto</string>
+    <string name="error_invalid_data">Dati non validi</string>
+    
+    <!-- Additional widget strings -->
+    <string name="income_label">Entrate</string>
+    <string name="expenses_label">Uscite</string>
+    <string name="no_recent_transactions_message">Nessuna transazione recente</string>
+    <string name="no_expenses_recorded_message">Nessuna spesa registrata</string>
+    <string name="no_data_to_display_message">Nessun dato da visualizzare</string>
+    <string name="tap_to_expand_text">Tocca per espandere</string>
+    <string name="tap_to_collapse_text">Tocca per comprimere</string>
+    <string name="expand_action">Espandi</string>
+    <string name="collapse_action">Comprimi</string>
+
+    <!-- Authentication -->
+    <string name="registration_screen_title">Registrazione</string>
+    <string name="first_name">Nome</string>
+    <string name="last_name_field">Cognome</string>
+    <string name="birth_date_with_example">Data di nascita (es: 01/01/2000)</string>
+    <string name="already_have_account">Hai già un account? Accedi</string>
+    <string name="login_screen_title">Login</string>
+    <string name="no_account_register">Non hai un account? Registrati</string>
+    <string name="send_reset_link">Invia link di reset</string>
+    <string name="return_to_login">Torna al login</string>
+    <string name="verify_your_email">Verifica la tua email</string>
+    <string name="email_verification_message">Ti abbiamo inviato un\'email di verifica. Controlla la tua casella di posta e clicca sul link per confermare l\'indirizzo.</string>
+    <string name="open_email_app">Apri app email</string>
+    <string name="back_to_login_button">Torna al login</string>
+
+    <!-- Transactions -->
+    <string name="transaction_type_income">Entrata</string>
+    <string name="new_transaction_title">Nuova Transazione</string>
+    <string name="transaction_form_instruction">Compila tutti i campi per aggiungere una nuova transazione</string>
+    <string name="transaction_type_section">Tipo Transazione</string>
+    <string name="income_transaction">Entrata</string>
+    <string name="expense_transaction">Uscita</string>
+    <string name="transfer_transaction">Trasf.</string>
+    <string name="transaction_details_section">Dettagli Transazione</string>
+    <string name="transaction_name_label">Nome transazione</string>
+    <string name="accounts_plural">Conti</string>
+    <string name="account_singular">Conto</string>
+    <string name="source_account">Conto di origine</string>
+    <string name="notes_optional">Note (opzionale)</string>
+
+    <!-- Investments -->
+    <string name="warning_title">Attenzione</string>
+    <string name="delete_investment_confirmation">Stai per eliminare definitivamente l\'investimento \"%1$s\".</string>
+    <string name="action_irreversible">Questa azione non può essere annullata.</string>
+    <string name="ticker_placeholder">Es: AAPL, TSLA, BTC</string>
+    <string name="price_per_share_euro">Prezzo per azione (€)</string>
+    <string name="date_format_placeholder">gg/mm/aaaa</string>
+    <string name="invalid_price_error">Prezzo per azione non valido</string>
+    <string name="invalid_quantity_error">Quantità non valida</string>
+
+    <!-- Accounts -->
+    <string name="delete_account_confirmation_msg">Stai per eliminare definitivamente il conto \"%1$s\".</string>
+    <string name="delete_account_warning">Questa azione non può essere annullata e verranno eliminate anche tutte le transazioni associate.</string>
+    <string name="account_name_placeholder">Es: Hype, Intesa, Contanti...</string>
+    <string name="enter_valid_balance">Inserisci un saldo valido</string>
+
+    <!-- Onboarding -->
+    <string name="choose_your_avatar">Scegli il tuo avatar</string>
+    <string name="choose_avatar_button">Scegli avatar</string>
+    <string name="add_your_categories">Aggiungi le tue categorie</string>
+    <string name="add_category_button">Aggiungi categoria</string>
+    <string name="add_your_accounts">Aggiungi i tuoi conti</string>
+    <string name="add_account_btn">Aggiungi conto</string>
+
+    <!-- Settings -->
+    <string name="change_password_title">Cambia password</string>
+    <string name="change_password">Cambia password</string>
+    <string name="new_password">Nuova password</string>
+    <string name="confirm_new_password">Conferma nuova password</string>
+    <string name="password_updated">Password aggiornata!</string>
+    <string name="password_length_error">La password deve contenere almeno 6 caratteri</string>
+    <string name="passwords_not_match">Le password non corrispondono</string>
+    <string name="user_avatar_description">Avatar utente</string>
+    <string name="last_name_label">Cognome</string>
+    <string name="birth_date_label">Data di nascita</string>
+    <string name="irreversible_operation">Questa operazione è irreversibile.</string>
+    <string name="contact_support">Contatta supporto</string>
+    <string name="send_email_support">Invia un\'email a supporto@example.com</string>
+
+    <!-- Categories -->
+    <string name="new_category_title">Nuova Categoria</string>
+    <string name="edit_category_title">Modifica Categoria</string>
+    <string name="category_name_placeholder">Es: Spese, Entrate, Casa...</string>
+    <string name="new_subcategory_title">Nuova Sottocategoria</string>
+    <string name="edit_subcategory_title">Modifica Sottocategoria</string>
+    <string name="subcategory_placeholder">Es: Alimentari, Benzina, Utenze...</string>
+    <string name="category_management_help">Crea le tue categorie per organizzare meglio le transazioni</string>
+
+    <!-- Actions -->
+    <string name="back_action">Indietro</string>
+    <string name="edit_action">Modifica</string>
+    <string name="delete_action">Elimina</string>
+    <string name="cancel_action">Annulla</string>
+    <string name="save_action">Salva</string>
+    <string name="confirm_action">Conferma</string>
+
+    <!-- Tooltips -->
+    <string name="edit_investment_tooltip">Cambia ticker, quantità o importo</string>
+    <string name="edit_account_tooltip">Cambia nome, tipo o saldo</string>
+    <string name="edit_account">Modifica Conto</string>
+    <string name="subcategory">Sottocategoria</string>
+    <string name="delete_permanently_tooltip">Rimuovi definitivamente</string>
+    <string name="add_subcategory_tooltip">Crea una nuova sottocategoria</string>
+
+    <!-- Home -->
+    <string name="accounts_label">Conti:</string>
+    <string name="categories_label">Categorie:</string>
+    <string name="see_all_button">Vedi tutte</string>
+    <string name="add_transaction_description">Aggiungi transazione</string>
+
+    <!-- Settings and Profile -->
+    <string name="settings">Impostazioni</string>
+    <string name="edit_profile">Modifica profilo</string>
+    <string name="manage_categories">Gestione categorie</string>
+    <string name="notifications">Notifiche</string>
+    <string name="operation_irreversible">Questa operazione è irreversibile.</string>
+    <string name="go_back">Torna indietro</string>
+    <string name="user_avatar">Avatar utente</string>
+    <string name="delete_photo">Elimina foto</string>
+    <string name="add_photo">Aggiungi foto</string>
+    <string name="delete_profile_photo_title">Elimina foto profilo?</string>
+    <string name="delete_profile_photo_message">Vuoi rimuovere la foto profilo?</string>
+    <string name="name">Nome</string>
+    <string name="surname">Cognome</string>
+    <string name="birth_date">Data di nascita</string>
+
+    <!-- Dialogs and Components -->
+    <string name="choose_color">Scegli un colore</string>
+    <string name="choose_icon">Scegli un\'icona</string>
+    <string name="category_name">Nome Categoria</string>
+    <string name="subcategory_name">Nome Sottocategoria</string>
+    <string name="subcategory_name_placeholder">Es: Alimentari, Benzina, Utenze...</string>
+    <string name="no_subcategories">Nessuna sottocategoria</string>
+    <string name="subcategories_count">sottocategorie</string>
+    <string name="options">Opzioni</string>
+    <string name="subcategories">Sottocategorie</string>
+    <string name="manage_category">Gestisci Categoria</string>
+    <string name="add_subcategory">Aggiungi Sottocategoria</string>
+    <string name="create_new_subcategory">Crea una nuova sottocategoria</string>
+    <string name="change_name_icon_color">Cambia nome, icona o colore</string>
+    <string name="subcategories_with_count">Sottocategorie</string>
+    <string name="remove_category_and_subcategories">Rimuovi categoria e sottocategorie</string>
+    <string name="delete_subcategory">Elimina sottocategoria</string>
+
+    <!-- Account Management -->
+    <string name="change_name_type_balance">Cambia nome, tipo o saldo</string>
+    <string name="remove_permanently">Rimuovi definitivamente</string>
+    <string name="no_accounts_configured">Nessun conto configurato</string>
+    <string name="accounts_configured">conti configurati</string>
+    <string name="no_accounts_yet">Nessun conto ancora</string>
+    <string name="add_first_account_message">Aggiungi il tuo primo conto per iniziare a tracciare le tue finanze</string>
+    <string name="delete_account_title">Elimina Conto</string>
+    <string name="cash">Contanti</string>
+    <string name="card">Carta</string>
+    <string name="checking_account">Conto corrente</string>
+    <string name="investments">Investimenti</string>
+    <string name="current_balance">Saldo Attuale</string>
+    <string name="account_type">Tipo di Conto</string>
+    <string name="enter_name_error">Inserisci un nome</string>
+    <string name="select_type_error">Seleziona un tipo</string>
+    <string name="enter_valid_balance_error">Inserisci un saldo valido</string>
+
+    <!-- Investment Management -->
+    <string name="investment">Investimento</string>
+    <string name="profit">Guadagno</string>
+    <string name="loss">Perdita</string>
+    <string name="invested">Investito</string>
+    <string name="quantity">Quantità</string>
+    <string name="purchased_on">Acquistato il</string>
+    <string name="manage_investment">Gestisci Investimento</string>
+    <string name="change_ticker_quantity_amount">Cambia ticker, quantità o importo</string>
+    <string name="sell">Vendi</string>
+    <string name="sell_investment">Vendi Investimento</string>
+    <string name="edit_investment">Modifica Investimento</string>
+    <string name="you_will_receive">Incasserai</string>
+    <string name="add_investment">Aggiungi investimento</string>
+    <string name="initially_invested">Investito inizialmente</string>
+    <string name="total_amount_to_invest">Importo totale da investire:</string>
+    <string name="invalid_quantity">Quantità non valida</string>
+
+    <!-- Transaction Management -->
+    <string name="transfer_short">Trasf.</string>
+    <string name="edit_transaction">Modifica Transazione</string>
+    <string name="delete_transaction">Elimina Transazione</string>
+    <string name="change">Cambia</string>
+    <string name="enter_name">Inserisci nome</string>
+    <string name="enter_surname">Inserisci cognome</string>
+    <string name="destination_account">Conto di destinazione</string>
+    <string name="select_category">Seleziona categoria</string>
+    <string name="select_subcategory_optional">Seleziona sottocategoria (opzionale)</string>
+    <string name="add_transaction_note">Aggiungi una nota per questa transazione...</string>
+    <string name="ok">OK</string>
+    <string name="all">Tutte</string>
+    <string name="all_transactions">Tutte le transazioni</string>
+    <string name="search">Cerca</string>
+    <string name="unknown">Sconosciuta</string>
+    <string name="delete_transaction_title">Elimina transazione?</string>
+    <string name="delete_transaction_message">Vuoi davvero eliminare la transazione</string>
+    <string name="amount_euro">Importo (€)</string>
+
+    <!-- Goals and Objectives -->
+    <string name="expiry">Scadenza:</string>
+    <string name="add_goal">Aggiungi obiettivo</string>
+    <string name="delete_goal_title">Elimina obiettivo?</string>
+    <string name="delete_goal_message">Vuoi davvero eliminare l\'obiettivo</string>
+    <string name="enter_expiry_error">Inserisci la scadenza</string>
+    <string name="edit_goal">Modifica obiettivo</string>
+    <string name="expiry_date_format">Scadenza (dd/MM/yyyy)</string>
+
+    <!-- Onboarding -->
+    <string name="welcome_to_trackthat">Benvenuto in TrackThat</string>
+    <string name="organize_your_tasks">Organizza le tue task</string>
+    <string name="collaborate_with_others">Collabora con gli altri</string>
+    <string name="start">Inizia</string>
+    <string name="type">Tipo</string>
+
+    <!-- Common Actions -->
+    <string name="home">Home</string>
+    <string name="error_prefix">Errore:</string>
+
+    <!-- Existing errors -->
+    <string name="errore_email_in_uso">Email già usata</string>
+    <string name="errore_generico">Errore generico\n</string>
+    <string name="errore_id_utente">Errore in id utente</string>
+    <string name="errore_credenziali">Inserisci email e password</string>
+    <string name="errore_email_non_verificata">Email non verificata. Controlla la tua casella di posta.</string>
+    <string name="errore_login_fallito">Errore durante il login</string>
+    <string name="errore_campi_registrazione">Compila tutti i campi correttamente</string>
+    <string name="errore_registrazione_fallita">Registrazione fallita</string>
+    <string name="errore_reset_password_fallito">Errore durante l\'invio della mail di reset</string>
+    <string name="errore_email_vuota">Inserisci un\'email valida</string>
+    <string name="errore_eliminazione_account">Errore durante la eliminazione dell\'account.</string>
+    <string name="errore_aggiornamento_profilo">Impossibile aggiornare il profilo</string>
+    <string name="errore_caricamento_profilo_utente">Errore nel caricamento del profilo</string>
+
+    <!-- STRINGHE AGGIUNTE PER LOCALIZZAZIONE -->
+    <string name="new_transaction">Nuova Transazione</string>
+    <string name="transaction_type">Tipo Transazione</string>
+    <string name="income">Entrata</string>
+    <string name="expense">Uscita</string>
+    <string name="transfer">Trasf.</string>
+    <string name="transaction_details">Dettagli Transazione</string>
+    <string name="transaction_name">Nome transazione</string>
+    <string name="default_amount">0.00</string>
+    <string name="accounts">Conti</string>
+    <string name="enter_goal_name_error">Inserisci un nome per l\'obiettivo</string>
+    <string name="enter_goal_amount_error">Inserisci l\'importo obiettivo</string>
+    <string name="invalid_goal_amount_error">Importo obiettivo non valido</string>
+    <string name="enter_amount_error">Inserisci un importo</string>
+    <string name="invalid_amount_error">Importo non valido</string>
+    <string name="select_account_error">Seleziona un conto</string>
+    <string name="due_date_prefix">Scadenza:</string>
+    <string name="delete_goal_message_format">Vuoi davvero eliminare l\'obiettivo \"%s\"?</string>
+    <string name="app_info_title">Info sull\'app</string>
+    <string name="app_version">Versione 1.0</string>
+    <string name="your_categories">Le Tue Categorie</string>
+    <string name="no_categories_configured">Nessuna categoria configurata</string>
+    <string name="categories_count_format">%d categorie configurate</string>
+    <string name="no_categories_yet">Nessuna categoria ancora</string>
+    <string name="create_categories_message">Crea le tue categorie per organizzare meglio le transazioni</string>
+    <string name="create_first_category">Crea prima categoria</string>
+    <string name="account_placeholder">Es: Hype, Intesa, Contanti...</string>
+    <string name="stock_placeholder">Es: AAPL, TSLA, BTC</string>
+    <string name="date_placeholder">gg/mm/aaaa</string>
+
+    <!-- Stringhe hardcoded aggiuntive trovate -->
+    <string name="add_category_content_desc">Aggiungi categoria</string>
+    <string name="add_investment_content_desc">Aggiungi investimento</string>
+    <string name="password_length_validation">La password deve contenere almeno 6 caratteri</string>
+    <string name="passwords_dont_match">Le password non corrispondono</string>
+    <string name="select_type">Seleziona un tipo</string>
+    <string name="enter_ticker">Inserisci un ticker</string>
+    <string name="invalid_price_per_share">Prezzo per azione non valido</string>
+    <string name="total_amount_calculation_error">Errore nel calcolo importo totale</string>
+    <string name="unknown_category">Sconosciuta</string>
+    <string name="manage_account">Gestisci Conto</string>
+    <string name="select_investment_account_placeholder">Seleziona conto per l\'investimento</string>
+
+    <!-- Stringhe hardcoded rimanenti -->
+    <string name="transaction_type_expense">Uscita</string>
+    <string name="transaction_type_transfer">Trasf.</string>
+    <string name="filter_all">Tutte</string>
+    <string name="goal_allocation_transaction">Allocazione obiettivo</string>
+    
+    <!-- Stringhe di formattazione e liste -->
+    <string name="list_item_prefix">- %s</string>
+    <string name="bullet_point_prefix">• %s</string>
+    <string name="arrow_separator"> > </string>
+    <string name="and_others_format">e altre %d...</string>
+    <string name="language_italian">Italiano</string>
+    <string name="language_english">Inglese</string>
+    
+    <!-- Nuove stringhe per localizzazione -->
+    <string name="accounts_configured_count">%d conti configurati</string>
+    <string name="confirm_sale">Conferma Vendita</string>
+    <string name="investment_symbol">Simbolo Investimento</string>
+    <string name="investment_details">Dettagli Investimento</string>
+    <string name="no_investments_yet">Nessun investimento ancora</string>
+    <string name="add_first_investment_message">Inizia a investire per far crescere il tuo patrimonio</string>
+    <string name="no_investments_configured">Nessun investimento configurato</string>
+    <string name="investments_configured_count">%d investimenti configurati</string>
+    <string name="reference_account">Conto di Riferimento</string>
+    <string name="purchase_date_optional">Data Acquisto (opzionale)</string>
+    <string name="account_with_balance">%1$s (€%2$s)</string>
+    <string name="balance_format">€%s</string>
+    
+    <!-- Stringhe mancanti per miglioramenti UI -->
+    <string name="login_welcome_message">Bentornato su TrackThat</string>
+    <string name="email_placeholder">tua.email@example.com</string>
+    <string name="password_placeholder">Inserisci la tua password</string>
+    <string name="no_account_text">Non hai un account?</string>
+    <string name="register_here">Registrati qui</string>
+    <string name="registration_welcome_message">Unisciti a TrackThat oggi</string>
+    <string name="personal_info">Informazioni Personali</string>
+    <string name="first_name_placeholder">Inserisci il tuo nome</string>
+    <string name="last_name_placeholder">Inserisci il tuo cognome</string>
+    <string name="selected_date">Data Selezionata</string>
+    <string name="account_credentials">Credenziali Account</string>
+    <string name="already_have_account_text">Hai già un account?</string>
+    <string name="login_here">Accedi qui</string>
+    <string name="avatar_description">Scegli una foto profilo</string>
+    <string name="avatar_preview">Anteprima Avatar</string>
+    <string name="no_avatar">Nessun avatar selezionato</string>
+    <string name="change_avatar">Cambia avatar</string>
+    <string name="optional_step">Questo passaggio è opzionale</string>
+    <string name="category_placeholder">Inserisci nome categoria</string>
+    <string name="category_color">Colore Categoria</string>
+</resources>
